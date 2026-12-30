@@ -16,6 +16,6 @@ Find a sunny spot outside for your coffee, and share your experience with the co
 
 You are the DJ. Beat the crew that paints your city grey. Free to play, best on your phone.
 
-<a href="https://bumbaclap.com"><img src="assets/bumbaclap-preview.jpg" width="100%" alt="A record that wears a yellow cap, the name Bumbaclap in graffiti letters and the DJ in the middle of a fight."></a>
+<a href="https://bumbaclap.com"><img src="assets/bumbaclap-preview.jpg" width="100%" alt="A DJ and three friends splash colour at a giant robot and its painters in front of a grey wall. Between them, the name Bumbaclap in graffiti letters."></a>
 
 **[Play Bumbaclap →](https://bumbaclap.com)** &nbsp;·&nbsp; Phaser, TypeScript, Vite
